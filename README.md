@@ -27,6 +27,8 @@ Most of these conversations are never written down. Urgent requests get lost, fo
 | 🛟 **Coaches struggling businesses** | A Business Rescue module diagnoses a company's financial health and builds a step-by-step turnaround roadmap. |
 | 📣 **Promotes partners worldwide** | An Ad Studio creates multilingual (EN/KO/FR) campaigns for partner products. |
 | 🌏 **Works in three languages** | The whole interface, and every AI result, is available in English, 한국어 and Français. Callers can speak any of the three. |
+| 🏢 **One platform, many partner companies** | Each partner company signs in with its own accounts and sees only its own data. |
+| 📲 **On phones and laptops, even offline** | Installable app for Android, laptops and iPhone. Work saved without internet is sent automatically when the connection returns. |
 
 ---
 
@@ -34,7 +36,7 @@ Most of these conversations are never written down. Urgent requests get lost, fo
 
 ```mermaid
 flowchart LR
-    A["📱 Samsung / Android phone<br/>AegisPulse Calls app"] -->|"call recording<br/>after each call"| S
+    A["📱 Samsung / Android phone<br/>AegisPulse app"] -->|"call recording<br/>after each call"| S
     W["💬 WhatsApp / KakaoTalk call"] -->|"call logged +<br/>30-second voice summary"| S
     L["💻 Laptop microphone<br/>Call Listener"] -->|"starts on voice,<br/>stops after silence"| S
     U["⬆️ Uploaded audio files"] --> S
@@ -45,7 +47,7 @@ flowchart LR
 ```
 
 ### 1. Android phone app: fully automatic
-A lightweight Android app (about 60 KB) connects a phone to the platform by scanning a QR code.
+A lightweight Android app (about 65 KB) contains the complete platform **and** automatic call capture. After signing in, one tap on *Use this phone for automatic call capture* connects the phone (a QR code from a computer also works).
 
 - **Normal phone calls:** the phone's own automatic call recording (Samsung Galaxy) is sent to the platform when the call ends. The caller's number and contact name come from the call log.
 - **WhatsApp and KakaoTalk calls:** these apps do not allow recording. The call is logged automatically, and the phone asks the user for a 30-second spoken summary, which is transcribed and analysed the same way.
@@ -54,7 +56,7 @@ A lightweight Android app (about 60 KB) connects a phone to the platform by scan
 
 <p>
 <img src="screenshots/phones.png" width="66%" alt="Phones page with status lights">
-<img src="screenshots/phone-app.png" width="30%" alt="AegisPulse Calls Android app">
+<img src="screenshots/phone-app.png" width="30%" alt="AegisPulse Android app">
 </p>
 
 ### 2. Call Listener on the laptop
@@ -73,6 +75,29 @@ Every call, email and visit in one place, classified by domain, type, urgency an
 
 ![Inbox](screenshots/inbox.png)
 
+## Partner companies and roles
+
+AegisPulse is used by several partner companies on the same platform, each completely separated from the others.
+
+| Role | What they can do |
+|---|---|
+| 👑 **Platform administrator** | Creates partner companies and their accounts, can view all companies or one at a time, can deactivate a company. |
+| 🏢 **CEO** (company administrator) | Sees and manages everything of their own company, including deleting records and resetting the secretary's password. |
+| 📝 **Secretary** | Logs calls, visits and emails, manages follow-ups and partners, but **cannot delete** anything. |
+
+Calls captured by a company's phones go straight into that company's inbox.
+
+## Mobile app: phones, laptops, offline
+
+The same app, with the same data, on every device:
+
+- **Android:** download the app from the platform. It contains the whole platform plus automatic call capture.
+- **Laptop / PC:** install it from Chrome or Edge as an app with its own window and icon.
+- **iPhone / iPad:** add it to the home screen. (Apple does not allow automatic call recording on iPhone.)
+- **Offline:** pages already opened still work. New records and call recordings are kept on the device and **synchronised automatically** when the connection returns.
+
+<p><img src="screenshots/mobile-app.png" width="40%" alt="Mobile app download page"></p>
+
 ## Fully trilingual
 
 The interface and the AI's recommendations switch instantly between English, Korean and French.
@@ -84,6 +109,7 @@ The interface and the AI's recommendations switch instantly between English, Kor
 ## Privacy and security
 
 - Every page requires sign-in. Call recordings are never publicly accessible.
+- Partner companies are fully isolated: a company's staff can never see or change another company's data, and secretaries cannot delete records.
 - Each connected phone has its own secret key, stored encrypted (hashed) on the server. A phone can be disconnected from the website at any moment.
 - The phone app only sends calls made **after** it was connected; older recordings stay on the phone. From WhatsApp and KakaoTalk it reads only call notifications, never messages.
 - Speech recognition runs on the platform's own server: audio recordings are never sent to third-party services. (Optionally, the written transcript can be sent to a large language model for richer summaries; this is off by default.)
@@ -97,6 +123,7 @@ The interface and the AI's recommendations switch instantly between English, Kor
 | Speech-to-text | Whisper (open-source model, runs on our own server) |
 | AI agents | Multi-agent pipeline: collector, classifier, sentiment & urgency, advisor, follow-up scheduler, business-rescue coach (optional LLM enrichment) |
 | Dashboards | Bootstrap · Chart.js |
+| Offline & install | Progressive Web App (service worker, on-device queue, automatic sync) |
 | Phone app | Native Android (Kotlin), no third-party libraries |
 | Hosting | Render (Singapore region) |
 
@@ -107,7 +134,7 @@ The interface and the AI's recommendations switch instantly between English, Kor
 ## Roadmap
 
 - Shared business phone number (cloud telephony) so that every call is captured, not only calls on connected phones
-- iPhone support
+- Native iPhone app (call capture stays impossible on iPhone: Apple restriction)
 - Integration with email inboxes and KakaoTalk Channel
 - Weekly AI management briefing by email
 

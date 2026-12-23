@@ -21,8 +21,8 @@ Most of these conversations are never written down. Urgent requests get lost, fo
 | | |
 |---|---|
 | 📞 **Captures every call automatically** | Phone calls are recorded, transcribed and logged with no button to press, from a Samsung/Android phone or from the laptop microphone. |
-| 🧠 **Understands the conversation** | A team of AI agents reads each interaction: who called, which company, what they need, how urgent it is, how they feel, and which UN Sustainable Development Goal it relates to. |
-| ✅ **Decides the next step** | Each case gets a recommended action and scheduled follow-ups. Overdue cases are escalated automatically. |
+| 🧠 **Understands the conversation** | A team of AI agents reads each interaction: who called, which company, what they need, how urgent it is, how they feel, and which UN Sustainable Development Goal it relates to. Call summaries quote the key points, what was asked or promised, dates and amounts; personal calls are recognised and get no business follow-up. |
+| ✅ **Decides the next step** | Each case gets a concrete recommended action (e.g. *call back to confirm by Friday*) and scheduled follow-ups. Overdue cases are escalated automatically. |
 | 📊 **Shows management the big picture** | A live dashboard and a printable executive report: top problems, trends, satisfaction, resolution rate, at-risk partners. |
 | 🛟 **Coaches struggling businesses** | A Business Rescue module diagnoses a company's financial health and builds a step-by-step turnaround roadmap. |
 | 📣 **Promotes partners worldwide** | An Ad Studio creates multilingual (EN/KO/FR) campaigns for partner products. |
@@ -81,11 +81,13 @@ AegisPulse is used by several partner companies on the same platform, each compl
 
 | Role | What they can do |
 |---|---|
-| 👑 **Platform administrator** | Creates partner companies and their accounts, can view all companies or one at a time, can deactivate a company. |
-| 🏢 **CEO** (company administrator) | Sees and manages everything of their own company, including deleting records and resetting the secretary's password. |
+| 👑 **Platform administrator** | Creates partner companies and their accounts, can view all companies or one at a time, can deactivate a company, and can **restore anything deleted by mistake** from the recycle bin. |
+| 🏢 **CEO** (company administrator) | Sees and manages everything of their own company: adds and edits its partners, deletes records, resets the secretary's password. |
 | 📝 **Secretary** | Logs calls, visits and emails, manages follow-ups and partners, but **cannot delete** anything. |
 
 Calls captured by a company's phones go straight into that company's inbox.
+
+**Recycle bin:** nothing a CEO deletes is lost. Each deletion is kept in a recycle bin, together with what was deleted with it (follow-ups, call recording, partner links). The CEO can see their company's deleted items; the platform administrator can restore them exactly as they were, or erase them for good.
 
 ## Mobile app: phones, laptops, offline
 
